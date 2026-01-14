@@ -1,0 +1,17 @@
+.doctor {
+
+    width: 700px;
+    height: 720px;
+    border: 3px solid black;
+}
+h2{
+    color: greenyellow;
+}
+.tieude{
+    color: orange;
+    height: 50px;
+}
+.star {
+            font-size: 1.4em;
+            margin: 0 12px;
+        }

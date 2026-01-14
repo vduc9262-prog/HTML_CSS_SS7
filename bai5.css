@@ -1,0 +1,51 @@
+header{
+    font-family: cursive;
+}
+section span{
+    color: greenyellow;
+}
+.container{
+    margin: 200px 220px;
+    border: 1px solid black;
+}
+.cuoibai {
+    display: block;
+      width: 85%;
+      margin: 25px ;
+      padding: 16px;
+      background: #00bfff;
+      color: white;
+      border: none;
+      border-radius: 50px;
+      font-weight: bold;
+      cursor: pointer;
+      text-align: center;
+    
+}
+
+.content p {
+      margin: 12px 0;
+      font-size: 1.1em;
+
+    }
+    .tieude {
+      background: #00d4c8;
+      padding: 20px 15px;
+      text-align: center;
+      
+    }
+.hot-badge{
+   border: 0px solid red;
+    border-radius: 20px;
+    color: #ffffff;
+    background-color: red;
+    width: 55px;
+    height: 30px;
+    position: relative ;
+    bottom: 81px;
+    left: 345px;
+    font-size: 20px;
+    line-height: 30px;
+ 
+
+}
